@@ -1,12 +1,13 @@
 {
-  "version": "1.2.0",
-  "versionCode": 3,
-  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v1.2.0/roughbook-v1.2.0-arm64.apk",
-  "sha256": "4c5cca98c43afafad60a37f30732aa6d4831580e194a404f4b959912830af06c",
+  "version": "1.3.0",
+  "versionCode": 4,
+  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v1.3.0/roughbook-v1.3.0-arm64.apk",
+  "sha256": "74cf60f7dfd16e7d7aadaec8bd7198666e2a89f13fdc24cab8d9267e7cb13d90",
   "forceUpdate": false,
   "changelog": [
-    "New Tables calculator (1 to 10 & 1 to 20)",
-    "Hindi Pahada voice teacher support",
-    "Faster in app one tap updates"
+    "New 2-tab layout: Classroom (Classes 1-10) & decluttered Roughbook solver",
+    "Real stroke-by-stroke 0-9 digit writing animation with working speed controls",
+    "Upgraded natural Hindi & English teacher voice + vertical notebook anatomy",
+    "Hybrid cloud chapter packs with instant offline caching & live Online/Offline status"
   ]
 }
