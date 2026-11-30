@@ -1,6 +1,6 @@
 {
   "version": "1.2.0",
-  "versionCode": 3,
+  "versionCode": 4,
   "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v1.2.0/roughbook-v1.2.0-arm64.apk",
   "sha256": "4c5cca98c43afafad60a37f30732aa6d4831580e194a404f4b959912830af06c",
   "forceUpdate": false,
