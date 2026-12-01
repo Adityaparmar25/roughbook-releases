@@ -154,4 +154,607 @@
     }
 
     h1 {
-      font-size: 24px
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      line-height: 1.25;
+      margin-bottom: 8px;
+    }
+
+    .lead {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    /* Download CTA */
+    .download-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 13px;
+      background: var(--accent);
+      color: #fff;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      box-shadow: 0 10px 24px -8px rgba(37, 99, 235, 0.65);
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+
+    .download-btn:hover { background: var(--accent-hover); }
+    .download-btn:active { transform: scale(0.985); }
+
+    .download-btn.loading {
+      opacity: 0.78;
+      pointer-events: none;
+    }
+
+    .meta-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px 14px;
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .meta-strip strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .status-note {
+      margin-top: 10px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--amber);
+      display: none;
+    }
+
+    /* Section Headings */
+    .section-title {
+      font-size: 14px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #cbd5e1;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Changelog */
+    .changelog {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+    }
+
+    .changelog li {
+      position: relative;
+      padding-left: 16px;
+      font-size: 13.5px;
+      color: #cbd5e1;
+    }
+
+    .changelog li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    /* Install Steps */
+    .steps {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .step {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: #93c5fd;
+      font-size: 12px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .step-text {
+      font-size: 13.5px;
+      color: #cbd5e1;
+    }
+
+    .step-text strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Highlights Grid */
+    .features {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    .feat {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+      color: #cbd5e1;
+    }
+
+    .feat strong {
+      display: block;
+      color: var(--text);
+      font-size: 13px;
+      margin-bottom: 2px;
+    }
+
+    /* SHA-256 Details */
+    details.verify-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 16px;
+      margin-bottom: 16px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    details.verify-box summary {
+      cursor: pointer;
+      font-weight: 600;
+      color: #cbd5e1;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    details.verify-box summary::-webkit-details-marker { display: none; }
+
+    .sha-wrap {
+      margin-top: 10px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .sha-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 11px;
+      word-break: break-all;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 8px 10px;
+      border-radius: 8px;
+      color: #93c5fd;
+    }
+
+    .copy-btn {
+      align-self: flex-start;
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    footer a {
+      color: #93c5fd;
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo-badge" aria-hidden="true">R</div>
+        <div>
+          <div class="brand-title">Roughbook</div>
+          <div class="brand-sub" data-i18n="tagline">CBSE Math • Classes 1–10</div>
+        </div>
+      </div>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" id="btnEn">EN</button>
+        <button type="button" class="lang-btn" id="btnHi">हिंदी</button>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="pill-row">
+        <span class="pill verified"><span class="dot"></span><span data-i18n="pillFree">100% Free • No Ads</span></span>
+        <span class="pill" id="versionPill">Checking latest...</span>
+      </div>
+
+      <h1 data-i18n="heroTitle">Learn Math Like Your School Notebook</h1>
+      <p class="lead" data-i18n="heroLead">
+        Step-by-step vertical solutions, stroke-by-stroke handwriting animations, and Hindi &amp; English teacher voice — works offline.
+      </p>
+
+      <a
+        id="downloadBtn"
+        class="download-btn loading"
+        href="https://github.com/Adityaparmar25/roughbook-releases/releases/latest"
+        rel="noopener noreferrer"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        <span id="downloadLabel">Loading Latest APK...</span>
+      </a>
+
+      <div class="meta-strip">
+        <span>Android <strong>7.0+</strong></span>
+        <span id="metaSize" style="display:none;">Size: <strong id="sizeValue"></strong></span>
+        <span data-i18n="metaAuto">Auto-updates inside app</span>
+      </div>
+      <p id="statusNote" class="status-note"></p>
+
+      <div class="features">
+        <div class="feat">
+          <strong data-i18n="feat1Title">Classes 1–10</strong>
+          <span data-i18n="feat1Desc">Classroom lessons &amp; 3 practice levels</span>
+        </div>
+        <div class="feat">
+          <strong data-i18n="feat2Title">18+ Math Solvers</strong>
+          <span data-i18n="feat2Desc">Carries, borrows &amp; long division</span>
+        </div>
+        <div class="feat">
+          <strong data-i18n="feat3Title">Hindi &amp; English Voice</strong>
+          <span data-i18n="feat3Desc">Clear Indian teacher explanations</span>
+        </div>
+        <div class="feat">
+          <strong data-i18n="feat4Title">Offline Ready</strong>
+          <span data-i18n="feat4Desc">No login required, child-safe</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="changelogCard" style="display:none;">
+      <div class="section-title">
+        <span data-i18n="whatsNew">What's New</span>
+        <span id="releaseVersionTag" style="color:#93c5fd;font-size:12px;"></span>
+      </div>
+      <ul class="changelog" id="changelogList"></ul>
+    </section>
+
+    <section class="card">
+      <div class="section-title">
+        <span data-i18n="installTitle">How to Install on Android</span>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">1</span>
+          <span class="step-text" data-i18n="step1">Tap <strong>Download Roughbook APK</strong> above. If Chrome says <em>"File might be harmful"</em>, tap <strong>Download anyway</strong> (normal for direct APK downloads).</span>
+        </li>
+        <li class="step">
+          <span class="step-num">2</span>
+          <span class="step-text" data-i18n="step2">Open the downloaded file. If prompted, tap <strong>Settings</strong> and turn on <strong>Allow from this source</strong>.</span>
+        </li>
+        <li class="step">
+          <span class="step-num">3</span>
+          <span class="step-text" data-i18n="step3">Tap <strong>Install</strong> and open Roughbook. Future updates will notify you automatically inside the app.</span>
+        </li>
+      </ol>
+    </section>
+
+    <details class="verify-box" id="shaBox" style="display:none;">
+      <summary>
+        <span data-i18n="verifyTitle">APK Security Checksum (SHA-256)</span>
+        <span style="font-size:11px;color:#94a3b8;">▾</span>
+      </summary>
+      <div class="sha-wrap">
+        <div class="sha-code" id="shaValue"></div>
+        <button type="button" class="copy-btn" id="copyShaBtn" data-i18n="copyBtn">Copy SHA-256</button>
+      </div>
+    </details>
+
+    <footer>
+      <div>
+        <a id="allReleasesLink" href="https://github.com/Adityaparmar25/roughbook-releases/releases" target="_blank" rel="noopener noreferrer" data-i18n="allReleases">View all releases on GitHub</a>
+      </div>
+      <div data-i18n="footerNote">Official Roughbook Distribution Page</div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const REPO = "Adityaparmar25/roughbook-releases";
+      const RELEASES_FALLBACK_URL = "https://github.com/" + REPO + "/releases/latest";
+      const API_URL = "https://api.github.com/repos/" + REPO + "/releases/latest";
+
+      const I18N = {
+        en: {
+          tagline: "CBSE Math • Classes 1–10",
+          pillFree: "100% Free • No Ads",
+          heroTitle: "Learn Math Like Your School Notebook",
+          heroLead: "Step-by-step vertical solutions, stroke-by-stroke handwriting animations, and Hindi & English teacher voice — works offline.",
+          downloadPrefix: "Download Roughbook",
+          downloadFallback: "Open Latest Release on GitHub",
+          metaAuto: "Auto-updates inside app",
+          feat1Title: "Classes 1–10",
+          feat1Desc: "Classroom lessons & 3 practice levels",
+          feat2Title: "18+ Math Solvers",
+          feat2Desc: "Carries, borrows & long division",
+          feat3Title: "Hindi & English Voice",
+          feat3Desc: "Clear Indian teacher explanations",
+          feat4Title: "Offline Ready",
+          feat4Desc: "No login required, child-safe",
+          whatsNew: "What's New",
+          installTitle: "How to Install on Android",
+          step1: 'Tap <strong>Download Roughbook APK</strong> above. If Chrome says <em>"File might be harmful"</em>, tap <strong>Download anyway</strong> (normal for direct APK downloads).',
+          step2: 'Open the downloaded file. If prompted, tap <strong>Settings</strong> and turn on <strong>Allow from this source</strong>.',
+          step3: 'Tap <strong>Install</strong> and open Roughbook. Future updates will notify you automatically inside the app.',
+          verifyTitle: "APK Security Checksum (SHA-256)",
+          copyBtn: "Copy SHA-256",
+          copiedBtn: "Copied!",
+          allReleases: "View all releases on GitHub",
+          footerNote: "Official Roughbook Distribution Page",
+          fallbackNotice: "Direct version check unavailable right now — tap above to download from GitHub Releases."
+        },
+        hi: {
+          tagline: "CBSE गणित • कक्षा 1–10",
+          pillFree: "100% मुफ़्त • कोई विज्ञापन नहीं",
+          heroTitle: "स्कूल कॉपी की तरह गणित सीखें",
+          heroLead: "कदम-दर-कदम हल, हाथ से लिखने जैसा एनिमेशन और हिंदी व अंग्रेज़ी टीचर की आवाज़ — बिना इंटरनेट के भी चलता है।",
+          downloadPrefix: "Roughbook डाउनलोड करें",
+          downloadFallback: "GitHub से लेटेस्ट APK डाउनलोड करें",
+          metaAuto: "ऐप में ऑटो-अपडेट सुविधा",
+          feat1Title: "कक्षा 1–10 सिलेबस",
+          feat1Desc: "क्लासरूम पाठ और 3 अभ्यास स्तर",
+          feat2Title: "18+ गणित सॉल्वर",
+          feat2Desc: "हासिल, उधार और लंबी भाग विधि",
+          feat3Title: "हिंदी और अंग्रेज़ी आवाज़",
+          feat3Desc: "टीचर की तरह आसान व्याख्या",
+          feat4Title: "ऑफ़लाइन तैयार",
+          feat4Desc: "कोई लॉगिन नहीं, बच्चों के लिए सुरक्षित",
+          whatsNew: "नए अपडेट में क्या है",
+          installTitle: "एंड्रॉइड फोन में कैसे इंस्टॉल करें",
+          step1: 'ऊपर <strong>Roughbook डाउनलोड करें</strong> बटन दबाएं। अगर Chrome कहे <em>"File might be harmful"</em>, तो <strong>Download anyway</strong> दबाएं (यह सीधे APK डाउनलोड पर सामान्य संदेश है)।',
+          step2: 'डाउनलोड हुई फाइल खोलें। अगर अनुमति मांगे, तो <strong>Settings</strong> में जाकर <strong>Allow from this source</strong> चालू करें।',
+          step3: '<strong>Install</strong> दबाएं और Roughbook खोलें। आगे के सभी अपडेट आपको सीधे ऐप के अंदर मिल जाएंगे।',
+          verifyTitle: "APK सुरक्षा कोड (SHA-256)",
+          copyBtn: "SHA-256 कॉपी करें",
+          copiedBtn: "कॉपी हो गया!",
+          allReleases: "GitHub पर सभी वर्ज़न देखें",
+          footerNote: "आधिकारिक Roughbook डाउनलोड पेज",
+          fallbackNotice: "वर्ज़न की सीधी जांच अभी उपलब्ध नहीं है — ऊपर क्लिक करके GitHub से डाउनलोड करें।"
+        }
+      };
+
+      let currentLang = "en";
+      let resolvedRelease = null;
+
+      function parseSemver(ver) {
+        const clean = String(ver || "").replace(/^v/i, "").split("-")[0];
+        const parts = clean.split(".").map(function (n) { return parseInt(n, 10) || 0; });
+        return [parts[0] || 0, parts[1] || 0, parts[2] || 0];
+      }
+
+      function compareSemver(a, b) {
+        const pa = parseSemver(a);
+        const pb = parseSemver(b);
+        for (let i = 0; i < 3; i++) {
+          if (pa[i] !== pb[i]) return pa[i] - pb[i];
+        }
+        return 0;
+      }
+
+      function isSafeHttpsUrl(url) {
+        return typeof url === "string" && url.startsWith("https://");
+      }
+
+      function formatMb(bytes) {
+        if (!bytes || bytes <= 0) return "";
+        return (bytes / (1024 * 1024)).toFixed(1) + " MB";
+      }
+
+      function pickBestApk(assets) {
+        if (!Array.isArray(assets)) return null;
+        const apks = assets.filter(function (a) {
+          return a && typeof a.name === "string" && a.name.toLowerCase().endsWith(".apk") && isSafeHttpsUrl(a.browser_download_url);
+        });
+        if (!apks.length) return null;
+        return (
+          apks.find(function (a) { return !/(arm64|armeabi|x86)/i.test(a.name); }) ||
+          apks.find(function (a) { return /arm64/i.test(a.name); }) ||
+          apks[0]
+        );
+      }
+
+      function parseNotes(body) {
+        if (typeof body !== "string") return [];
+        return body
+          .split(/\r?\n/)
+          .map(function (l) { return l.trim(); })
+          .filter(function (l) { return /^[-*•]\s+/.test(l); })
+          .map(function (l) { return l.replace(/^[-*•]\s+/, "").trim(); })
+          .filter(Boolean);
+      }
+
+      async function fetchVersionJson() {
+        const res = await fetch("./version.json?t=" + Date.now(), { cache: "no-store" });
+        if (!res.ok) throw new Error("version.json HTTP " + res.status);
+        const data = await res.json();
+        if (!data || !isSafeHttpsUrl(data.apkUrl)) throw new Error("Invalid version.json");
+        return {
+          version: String(data.version || "").replace(/^v/i, ""),
+          apkUrl: data.apkUrl,
+          sha256: typeof data.sha256 === "string" ? data.sha256.trim() : "",
+          changelog: Array.isArray(data.changelog) ? data.changelog.map(String) : [],
+          sizeBytes: 0
+        };
+      }
+
+      async function fetchGitHubRelease() {
+        const res = await fetch(API_URL, {
+          headers: { Accept: "application/vnd.github+json" },
+          cache: "no-store"
+        });
+        if (!res.ok) throw new Error("GitHub API HTTP " + res.status);
+        const data = await res.json();
+        const apk = pickBestApk(data.assets);
+        if (!apk) throw new Error("No APK asset in latest release");
+        const digest = typeof apk.digest === "string" ? apk.digest.replace(/^sha256:/i, "").trim() : "";
+        return {
+          version: String(data.tag_name || "").replace(/^v/i, ""),
+          apkUrl: apk.browser_download_url,
+          sha256: digest,
+          changelog: parseNotes(data.body),
+          sizeBytes: Number(apk.size) || 0
+        };
+      }
+
+      function renderRelease() {
+        const t = I18N[currentLang];
+        const btn = document.getElementById("downloadBtn");
+        const label = document.getElementById("downloadLabel");
+        const pill = document.getElementById("versionPill");
+        const statusNote = document.getElementById("statusNote");
+
+        btn.classList.remove("loading");
+
+        if (!resolvedRelease) {
+          btn.href = RELEASES_FALLBACK_URL;
+          label.textContent = t.downloadFallback;
+          pill.textContent = "Android APK";
+          statusNote.textContent = t.fallbackNotice;
+          statusNote.style.display = "block";
+          return;
+        }
+
+        statusNote.style.display = "none";
+        const vTag = resolvedRelease.version ? "v" + resolvedRelease.version : "Latest";
+        btn.href = resolvedRelease.apkUrl;
+        label.textContent = t.downloadPrefix + " (" + vTag + ")";
+        pill.textContent = "Latest • " + vTag;
+
+        if (resolvedRelease.sizeBytes > 0) {
+          document.getElementById("sizeValue").textContent = formatMb(resolvedRelease.sizeBytes);
+          document.getElementById("metaSize").style.display = "inline";
+        }
+
+        const list = document.getElementById("changelogList");
+        list.textContent = "";
+        if (resolvedRelease.changelog.length > 0) {
+          resolvedRelease.changelog.forEach(function (item) {
+            const li = document.createElement("li");
+            li.textContent = item;
+            list.appendChild(li);
+          });
+          document.getElementById("releaseVersionTag").textContent = vTag;
+          document.getElementById("changelogCard").style.display = "block";
+        }
+
+        if (resolvedRelease.sha256) {
+          document.getElementById("shaValue").textContent = resolvedRelease.sha256;
+          document.getElementById("shaBox").style.display = "block";
+        }
+      }
+
+      function applyLanguage(lang) {
+        currentLang = lang;
+        document.documentElement.lang = lang;
+        document.getElementById("btnEn").classList.toggle("active", lang === "en");
+        document.getElementById("btnHi").classList.toggle("active", lang === "hi");
+
+        const dict = I18N[lang];
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          const key = el.getAttribute("data-i18n");
+          if (!dict[key]) return;
+          if (key === "step1" || key === "step2" || key === "step3") {
+            el.innerHTML = dict[key];
+          } else {
+            el.textContent = dict[key];
+          }
+        });
+        renderRelease();
+      }
+
+      document.getElementById("btnEn").addEventListener("click", function () { applyLanguage("en"); });
+      document.getElementById("btnHi").addEventListener("click", function () { applyLanguage("hi"); });
+
+      document.getElementById("copyShaBtn").addEventListener("click", function () {
+        if (!resolvedRelease || !resolvedRelease.sha256) return;
+        const btn = this;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(resolvedRelease.sha256).then(function () {
+            btn.textContent = I18N[currentLang].copiedBtn;
+            setTimeout(function () { btn.textContent = I18N[currentLang].copyBtn; }, 1800);
+          });
+        }
+      });
+
+      Promise.allSettled([fetchVersionJson(), fetchGitHubRelease()]).then(function (results) {
+        const vj = results[0].status === "fulfilled" ? results[0].value : null;
+        const gh = results[1].status === "fulfilled" ? results[1].value : null;
+
+        if (vj && gh) {
+          const cmp = compareSemver(gh.version, vj.version);
+          if (cmp > 0) {
+            resolvedRelease = gh;
+          } else {
+            resolvedRelease = {
+              version: vj.version,
+              apkUrl: vj.apkUrl,
+              sha256: vj.sha256 || gh.sha256,
+              changelog: vj.changelog.length ? vj.changelog : gh.changelog,
+              sizeBytes: cmp === 0 ? gh.sizeBytes : 0
+            };
+          }
+        } else {
+          resolvedRelease = vj || gh || null;
+        }
+        renderRelease();
+      });
+    })();
+  </script>
+</body>
+</html>
