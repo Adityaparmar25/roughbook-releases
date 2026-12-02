@@ -1,13 +1,14 @@
 {
-  "version": "1.5.0",
-  "versionCode": 3001,
-  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v1.5.0/roughbook-v1.5.0.apk",
-  "sha256": "b69a8f469a537002971ceccde4553e010a8cb02e61f63ddb79c312e844a68825",
+  "version": "1.7.0",
+  "versionCode": 3004,
+  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v1.7.0/roughbook-v1.7.0.apk",
+  "sha256": "b67b4bfd187d85807890e9a82012a0dcca01e25847db45e4d42cb1c0368ea76c",
   "forceUpdate": false,
   "changelog": [
-    "Universal APK build supporting all 32-bit and 64-bit Android phones",
-    "Triple-source in-app updater (GitHub Pages, Releases API & Raw) with browser fallback",
-    "Class-tiered Hindi & English teacher explanations with smart mistake tips",
-    "Fixed Counting sync, Place Value questions, Class 1 Tables/Division & cloud practice fallback"
+    "Interactive step-by-step notebook input with carry/borrow boxes and rough scribble pad",
+    "Prerequisite skill-boost drills and Word-Problem Decode Mode",
+    "Offline local sibling profiles (up to 4 kids) and spaced-repetition Mistake Notebook",
+    "1-tap offline WhatsApp Weekly Progress Report Card (PNG)",
+    "Offline bilingual Privacy Policy, Parental Gate & Android manifest security hardening"
   ]
 }
