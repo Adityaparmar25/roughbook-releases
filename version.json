@@ -1,14 +1,13 @@
 {
-  "version": "1.7.0",
-  "versionCode": 3004,
-  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v1.7.0/roughbook-v1.7.0.apk",
-  "sha256": "b67b4bfd187d85807890e9a82012a0dcca01e25847db45e4d42cb1c0368ea76c",
+  "version": "1.8.0",
+  "versionCode": 3005,
+  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v1.8.0/roughbook-v1.8.0.apk",
+  "sha256": "e8db2810eb209c7d23f08902b0dd6fc7baa6453735b9095ccc0da5b2e9047373",
   "forceUpdate": false,
   "changelog": [
-    "Interactive step-by-step notebook input with carry/borrow boxes and rough scribble pad",
-    "Prerequisite skill-boost drills and Word-Problem Decode Mode",
-    "Offline local sibling profiles (up to 4 kids) and spaced-repetition Mistake Notebook",
-    "1-tap offline WhatsApp Weekly Progress Report Card (PNG)",
-    "Offline bilingual Privacy Policy, Parental Gate & Android manifest security hardening"
+    "Store-ready release with play/direct build flavors and R8 hardening",
+    "Try-First anti-cheating gate and Homework Study Lock in Solver",
+    "Clean Class 6-10 academic header and Cloudflare Pages CDN failover",
+    "Adaptive dark icon, smooth back-button navigation and tablet layout polish"
   ]
 }
