@@ -1,13 +1,12 @@
 {
-  "version": "1.8.0",
-  "versionCode": 3005,
-  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v1.8.0/roughbook-v1.8.0.apk",
-  "sha256": "e8db2810eb209c7d23f08902b0dd6fc7baa6453735b9095ccc0da5b2e9047373",
+  "version": "1.8.1",
+  "versionCode": 3006,
+  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v1.8.1/roughbook-v1.8.1.apk",
+  "sha256": "b39e4592ed8116131e0876ad75005a518d9db3108c1f39b11aeda7fec330e04f",
   "forceUpdate": false,
   "changelog": [
-    "Store-ready release with play/direct build flavors and R8 hardening",
-    "Try-First anti-cheating gate and Homework Study Lock in Solver",
-    "Clean Class 6-10 academic header and Cloudflare Pages CDN failover",
-    "Adaptive dark icon, smooth back-button navigation and tablet layout polish"
+    "Android 16 (API 36) store-ready release with play and direct flavors",
+    "Cloudflare Pages and Workers CDN failover with strict JSON validation",
+    "R8 release hardening, adaptive dark icon, safe back navigation and tablet support"
   ]
 }
