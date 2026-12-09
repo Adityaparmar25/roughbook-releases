@@ -2,12 +2,9 @@
   "version": "2.2.0",
   "versionCode": 3010,
   "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v2.2.0/roughbook-v2.2.0.apk",
-  "sha256": "620b3c2e729e476a736290ef5b4929becbda667e73d55829552a566895d11db5",
+  "sha256": "5fc2084612966dcb557aa37f8398740b3d85a921f13ae8446c39f777fcffe24e",
   "forceUpdate": false,
   "changelog": [
-    "Fix word-problem decode operation validation and TTS acronym pronunciation",
-    "Add offline Teacher Result QR codes and question-by-question class error analytics",
-    "Add Manim-style interactive 3D net unfolding and geometry proof animations",
-    "Add Continue Learning hero card and offline progress backup/restore"
+    "Release v2.2.0: Decode fix, TTS sanitizer, Teacher QR item analysis & Manim-style geometry animations"
   ]
 }
