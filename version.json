@@ -1,12 +1,10 @@
 {
-  "version": "1.8.1",
-  "versionCode": 3006,
-  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v1.8.1/roughbook-v1.8.1.apk",
-  "sha256": "b39e4592ed8116131e0876ad75005a518d9db3108c1f39b11aeda7fec330e04f",
+  "version": "2.1.0",
+  "versionCode": 3009,
+  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v2.1.0/roughbook-v2.1.0.apk",
+  "sha256": "5520a91bec130a54270cc88f7766b2584c5d7b2cad88b721e8113d0ded8d5d87",
   "forceUpdate": false,
   "changelog": [
-    "Android 16 (API 36) store-ready release with play and direct flavors",
-    "Cloudflare Pages and Workers CDN failover with strict JSON validation",
-    "R8 release hardening, adaptive dark icon, safe back navigation and tablet support"
+    "Release v2.1.0: Parent Study Lock, 10-Min Daily Workout, Classes 3-10 Procedural Engines & Offline Teacher Test Codes"
   ]
 }
