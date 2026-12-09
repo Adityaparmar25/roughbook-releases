@@ -1,10 +1,13 @@
 {
-  "version": "2.1.0",
-  "versionCode": 3009,
-  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v2.1.0/roughbook-v2.1.0.apk",
-  "sha256": "5520a91bec130a54270cc88f7766b2584c5d7b2cad88b721e8113d0ded8d5d87",
+  "version": "2.2.0",
+  "versionCode": 3010,
+  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v2.2.0/roughbook-v2.2.0.apk",
+  "sha256": "620b3c2e729e476a736290ef5b4929becbda667e73d55829552a566895d11db5",
   "forceUpdate": false,
   "changelog": [
-    "Release v2.1.0: Parent Study Lock, 10-Min Daily Workout, Classes 3-10 Procedural Engines & Offline Teacher Test Codes"
+    "Fix word-problem decode operation validation and TTS acronym pronunciation",
+    "Add offline Teacher Result QR codes and question-by-question class error analytics",
+    "Add Manim-style interactive 3D net unfolding and geometry proof animations",
+    "Add Continue Learning hero card and offline progress backup/restore"
   ]
 }
