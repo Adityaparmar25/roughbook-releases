@@ -1,10 +1,10 @@
 {
-  "version": "2.2.0",
-  "versionCode": 3010,
-  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v2.2.0/roughbook-v2.2.0.apk",
-  "sha256": "5fc2084612966dcb557aa37f8398740b3d85a921f13ae8446c39f777fcffe24e",
+  "version": "2.3.0",
+  "versionCode": 3011,
+  "apkUrl": "https://github.com/Adityaparmar25/roughbook-releases/releases/download/v2.3.0/roughbook-v2.3.0.apk",
+  "sha256": "20614b708bd7d853fc0028332a56fd0cb9367a7f0315293bd75825159527ce7e",
   "forceUpdate": false,
   "changelog": [
-    "Release v2.2.0: Decode fix, TTS sanitizer, Teacher QR item analysis & Manim-style geometry animations"
+    "Release v2.3.0: Visual theory diagrams, clean single-language UI & zero-artifact-storage CI"
   ]
 }
